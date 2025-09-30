@@ -1,0 +1,260 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Citruspace: The Micro-SaaS Product Factory</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;800&display=swap" rel="stylesheet">
+    <style>
+        body {
+            font-family: 'Inter', sans-serif;
+            -webkit-font-smoothing: antialiased;
+            -moz-osx-font-smoothing: grayscale;
+        }
+        .slide {
+            display: none;
+            transition: opacity 0.5s ease-in-out;
+        }
+        .slide.active {
+            display: flex;
+        }
+        .progress-bar-fill {
+            transition: width 0.3s ease-in-out;
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 flex flex-col items-center justify-center h-screen overflow-hidden">
+
+    <!-- Main Deck Container -->
+    <main id="pitch-deck" class="relative w-full h-full flex items-center justify-center">
+        
+        <!-- Slide 1: Title -->
+        <section class="slide active flex-col items-center justify-center text-center p-8 lg:p-12">
+            <div class="mb-4">
+                <svg class="w-24 h-24 text-orange-500" viewBox="0 0 24 24" fill="none" xmlns="http://www.w3.org/2000/svg"><path d="M12 2C6.48 2 2 6.48 2 12C2 17.52 6.48 22 12 22C17.52 22 22 17.52 22 12C22 6.48 17.52 2 12 2ZM12 20C7.58 20 4 16.42 4 12C4 7.58 7.58 4 12 4C16.42 4 20 7.58 20 12C20 16.42 16.42 20 12 20Z" fill="currentColor"/><path d="M12 6C11.45 6 11 6.45 11 7V11C11 11.55 11.45 12 12 12C12.55 12 13 11.55 13 11V7C13 6.45 12.55 6 12 6Z" fill="currentColor"/><path d="M12 14C11.45 14 11 14.45 11 15C11 15.55 11.45 16 12 16C12.55 16 13 15.55 13 15C13 14.45 12.55 14 12 14Z" fill="currentColor"/></svg>
+            </div>
+            <h1 class="text-5xl lg:text-7xl font-extrabold text-gray-900">Citruspace</h1>
+            <p class="mt-4 text-xl lg:text-2xl text-gray-600">The Micro-SaaS Product Factory</p>
+        </section>
+
+        <!-- Slide 2: The Problem -->
+        <section class="slide flex-col items-center justify-center text-center p-8 lg:p-12">
+            <h2 class="text-4xl lg:text-5xl font-bold mb-4">The Problem</h2>
+            <p class="text-xl lg:text-2xl max-w-3xl mx-auto text-gray-700">The SaaS market is dominated by bloated, complex, and expensive software. Niche users with specific problems are left behind, forced to use clumsy workarounds or pay for features they don't need.</p>
+        </section>
+
+        <!-- Slide 3: The Opportunity -->
+        <section class="slide flex-col items-center justify-center text-center p-8 lg:p-12">
+            <h2 class="text-4xl lg:text-5xl font-bold mb-4">The Opportunity</h2>
+            <p class="text-xl lg:text-2xl max-w-3xl mx-auto text-gray-700">There is a massive, underserved "long tail" of niche problems. These are too small for large companies to target, but represent significant pain points for millions of solopreneurs, small businesses, and specialists.</p>
+        </section>
+
+        <!-- Slide 4: Our Solution -->
+        <section class="slide flex-col items-center justify-center text-center p-8 lg:p-12">
+            <h2 class="text-4xl lg:text-5xl font-bold mb-4">Our Solution: The Product Factory</h2>
+            <p class="text-xl lg:text-2xl max-w-3xl mx-auto text-gray-700">Citruspace isn't just one product. It's a highly efficient, repeatable process for systematically finding, validating, and launching a portfolio of simple, elegant micro-SaaS solutions.</p>
+            <p class="mt-4 text-lg text-orange-600 font-semibold">The Process is the Product.</p>
+        </section>
+
+        <!-- Slide 5: How It Works -->
+        <section class="slide flex-col items-center justify-center text-center p-8 lg:p-12">
+             <h2 class="text-4xl lg:text-5xl font-bold mb-8">How It Works: The 5-Phase Lifecycle</h2>
+             <div class="grid grid-cols-1 md:grid-cols-5 gap-4 w-full max-w-6xl">
+                 <div class="p-4 bg-white rounded-lg shadow-md border border-gray-200">
+                     <h3 class="font-bold text-lg text-orange-600">1. Idea</h3>
+                     <p class="text-sm text-gray-600 mt-1">Systematically find niche pain points on Reddit, G2, etc.</p>
+                 </div>
+                 <div class="p-4 bg-white rounded-lg shadow-md border border-gray-200">
+                     <h3 class="font-bold text-lg text-orange-600">2. Validate</h3>
+                     <p class="text-sm text-gray-600 mt-1">Create a landing page. Collect 50-100 emails in 1 week.</p>
+                 </div>
+                 <div class="p-4 bg-white rounded-lg shadow-md border border-gray-200">
+                     <h3 class="font-bold text-lg text-orange-600">3. Build</h3>
+                     <p class="text-sm text-gray-600 mt-1">Develop a lean MVP in 2-4 weeks using AI assistance.</p>
+                 </div>
+                 <div class="p-4 bg-white rounded-lg shadow-md border border-gray-200">
+                     <h3 class="font-bold text-lg text-orange-600">4. Launch</h3>
+                     <p class="text-sm text-gray-600 mt-1">Engage communities to get the first 100 users in 1 month.</p>
+                 </div>
+                 <div class="p-4 bg-white rounded-lg shadow-md border border-gray-200">
+                     <h3 class="font-bold text-lg text-orange-600">5. Operate</h3>
+                     <p class="text-sm text-gray-600 mt-1">Grow organically while starting the next product cycle.</p>
+                 </div>
+             </div>
+        </section>
+
+        <!-- Slide 6: Marketing Strategy -->
+        <section class="slide flex-col items-center justify-center text-center p-8 lg:p-12">
+            <h2 class="text-4xl lg:text-5xl font-bold mb-4">Marketing: Zero-Cost & Community-Led</h2>
+             <p class="text-xl lg:text-2xl max-w-3xl mx-auto text-gray-700">We don't buy ads. We build in public, engage authentically in the communities we serve, and grow organically by being genuinely helpful.</p>
+        </section>
+
+        <!-- Slide 7: Business Model -->
+        <section class="slide flex-col items-center justify-center text-center p-8 lg:p-12">
+            <h2 class="text-4xl lg:text-5xl font-bold mb-8">The Business Model: Lean & Profitable</h2>
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8 w-full max-w-4xl">
+                <div class="p-6 bg-white rounded-lg shadow-md border border-gray-200">
+                    <h3 class="text-xl font-bold">Price Point</h3>
+                    <p class="text-4xl font-extrabold text-orange-600 mt-2">$20</p>
+                    <p class="text-gray-600">per month</p>
+                </div>
+                 <div class="p-6 bg-white rounded-lg shadow-md border border-gray-200">
+                    <h3 class="text-xl font-bold">Fixed Costs</h3>
+                    <p class="text-4xl font-extrabold text-orange-600 mt-2">~$82</p>
+                    <p class="text-gray-600">per month</p>
+                </div>
+                 <div class="p-6 bg-white rounded-lg shadow-md border border-gray-200">
+                    <h3 class="text-xl font-bold">Break-Even</h3>
+                    <p class="text-4xl font-extrabold text-orange-600 mt-2">5</p>
+                    <p class="text-gray-600">paying users</p>
+                </div>
+            </div>
+        </section>
+
+        <!-- Slide 8: Year 1 Projections -->
+        <section class="slide flex-col items-center justify-center p-8 lg:p-12">
+             <h2 class="text-4xl lg:text-5xl font-bold mb-8 text-center">Year 1 Projections</h2>
+             <div class="w-full max-w-3xl bg-white rounded-lg shadow-md border border-gray-200 p-4">
+                <table class="w-full text-left">
+                    <thead>
+                        <tr class="border-b border-gray-200">
+                            <th class="p-3 font-bold">Quarter</th>
+                            <th class="p-3 font-bold">Products</th>
+                            <th class="p-3 font-bold">Subscribers</th>
+                            <th class="p-3 font-bold">MRR</th>
+                            <th class="p-3 font-bold">ARR</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr class="border-b border-gray-200">
+                            <td class="p-3">Q1</td>
+                            <td class="p-3">1</td>
+                            <td class="p-3">100</td>
+                            <td class="p-3 text-green-600 font-semibold">$2,000</td>
+                            <td class="p-3 text-green-600 font-semibold">$24,000</td>
+                        </tr>
+                        <tr class="border-b border-gray-200">
+                            <td class="p-3">Q2</td>
+                            <td class="p-3">2</td>
+                            <td class="p-3">300</td>
+                            <td class="p-3 text-green-600 font-semibold">$6,000</td>
+                            <td class="p-3 text-green-600 font-semibold">$72,000</td>
+                        </tr>
+                         <tr class="border-b border-gray-200">
+                            <td class="p-3">Q3</td>
+                            <td class="p-3">4</td>
+                            <td class="p-3">600</td>
+                            <td class="p-3 text-green-600 font-semibold">$12,000</td>
+                            <td class="p-3 text-green-600 font-semibold">$144,000</td>
+                        </tr>
+                         <tr>
+                            <td class="p-3">Q4</td>
+                            <td class="p-3">5</td>
+                            <td class="p-3">1,000</td>
+                            <td class="p-3 text-green-600 font-semibold">$20,000</td>
+                            <td class="p-3 text-green-600 font-semibold">$240,000</td>
+                        </tr>
+                    </tbody>
+                </table>
+             </div>
+        </section>
+        
+        <!-- Slide 9: The Vision -->
+        <section class="slide flex-col items-center justify-center text-center p-8 lg:p-12">
+            <h2 class="text-4xl lg:text-5xl font-bold mb-4">The Vision</h2>
+            <p class="text-xl lg:text-2xl max-w-3xl mx-auto text-gray-700">To build a vibrant, sustainable ecosystem of simple and indispensable software tools that empower thousands of individuals and small businesses worldwide.</p>
+        </section>
+
+        <!-- Slide 10: Contact -->
+        <section class="slide flex-col items-center justify-center text-center p-8 lg:p-12">
+            <h2 class="text-5xl lg:text-7xl font-extrabold text-gray-900">Thank You</h2>
+             <p class="mt-4 text-xl lg:text-2xl text-gray-600">Citruspace</p>
+        </section>
+
+    </main>
+
+    <!-- Navigation and Progress Bar -->
+    <footer class="fixed bottom-0 left-0 w-full p-4 bg-white/80 backdrop-blur-sm border-t border-gray-200">
+        <div class="max-w-7xl mx-auto flex items-center justify-between">
+             <!-- Navigation Buttons -->
+            <div class="flex items-center space-x-2">
+                <button id="prev-btn" class="p-2 rounded-md hover:bg-gray-200 disabled:opacity-50 disabled:cursor-not-allowed">
+                     <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M15 19l-7-7 7-7"></path></svg>
+                </button>
+                 <button id="next-btn" class="p-2 rounded-md hover:bg-gray-200 disabled:opacity-50 disabled:cursor-not-allowed">
+                     <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 5l7 7-7 7"></path></svg>
+                </button>
+            </div>
+            <!-- Progress Bar -->
+            <div class="flex-grow mx-4">
+                <div class="w-full bg-gray-200 rounded-full h-2.5">
+                    <div id="progress-bar" class="bg-orange-500 h-2.5 rounded-full progress-bar-fill" style="width: 10%"></div>
+                </div>
+            </div>
+             <!-- Slide Counter -->
+            <div id="slide-counter" class="text-sm font-medium text-gray-600">
+                1 / 10
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        document.addEventListener('DOMContentLoaded', () => {
+            const slides = document.querySelectorAll('.slide');
+            const prevBtn = document.getElementById('prev-btn');
+            const nextBtn = document.getElementById('next-btn');
+            const progressBar = document.getElementById('progress-bar');
+            const slideCounter = document.getElementById('slide-counter');
+            let currentSlide = 0;
+
+            function showSlide(index) {
+                slides.forEach((slide, i) => {
+                    slide.classList.toggle('active', i === index);
+                });
+                updateControls();
+            }
+
+            function updateControls() {
+                prevBtn.disabled = currentSlide === 0;
+                nextBtn.disabled = currentSlide === slides.length - 1;
+                
+                const progressPercentage = ((currentSlide + 1) / slides.length) * 100;
+                progressBar.style.width = `${progressPercentage}%`;
+                
+                slideCounter.textContent = `${currentSlide + 1} / ${slides.length}`;
+            }
+
+            function nextSlide() {
+                if (currentSlide < slides.length - 1) {
+                    currentSlide++;
+                    showSlide(currentSlide);
+                }
+            }
+
+            function prevSlide() {
+                if (currentSlide > 0) {
+                    currentSlide--;
+                    showSlide(currentSlide);
+                }
+            }
+
+            nextBtn.addEventListener('click', nextSlide);
+            prevBtn.addEventListener('click', prevSlide);
+
+            document.addEventListener('keydown', (e) => {
+                if (e.key === 'ArrowRight') {
+                    nextSlide();
+                } else if (e.key === 'ArrowLeft') {
+                    prevSlide();
+                }
+            });
+
+            // Initialize
+            showSlide(currentSlide);
+        });
+    </script>
+</body>
+</html>
